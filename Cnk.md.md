@@ -4,15 +4,15 @@
 def C(n,k,ret):
     if len(n) == k:
         print(n,ret)
-        return 0
+        return 1
     if k == 0:
         print(ret)
-        return 0
+        return 1
     tmp1 = ret.copy()
     tmp2 = ret.copy()
     tmp2.append(n[-1])
     return C(n[:len(n)-1],k,tmp1) + C(n[:len(n)-1],k-1,tmp2)
 
 ret = []
-C([1,2,3,4,5],2,ret)
+print(C([1,2,3,4,5],2,ret))
 ```
