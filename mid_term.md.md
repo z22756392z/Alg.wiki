@@ -128,7 +128,7 @@ Explanation: The only string in arr has all 26 characters.
 返回所有組合的最大長度。
 
 ```c++
-	int maxLength(vector<string>& A) {
+int maxLength(vector<string>& A) {
         vector<bitset<26>> dp = {bitset<26>()};
         int res = 0;
         for (auto& s : A) {
