@@ -73,7 +73,7 @@ Explanation: The only string in arr has all 26 characters.
 
 `un`，`iq`，`ue`  每個字串都有選擇與不選擇的兩個選項， `un` 選擇 加入 `choice`中 ，`un`不選擇 直接到下個字串， 選擇過 `un`的 又有選擇`iq` 加入 與不加入 `choice` 的選擇.....。
 
-![image-20221024210730949](./brute_force.png)
+![image-20221024210730949](https://github.com/z22756392z/Alg/blob/main/brute_force.png)
 
 時間複雜度: O(2^n)
 
