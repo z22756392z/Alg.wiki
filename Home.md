@@ -5,3 +5,5 @@ Welcome to the Alg wiki!
 [Cnk](Cnk.md)
 
 [Mid_term](mid_term.md)
+
+[Final_term](final_term.md)
