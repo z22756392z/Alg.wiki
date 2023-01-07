@@ -56,6 +56,7 @@ There are no longer two consecutive balloons of the same color. Total time = 1 +
 
 #### Two pointer:
 > 完全是原創，沒有問 AI 也沒有剪貼自網路。
+
 ​	
 首先有兩個指標方分別指向第一個氣球位置和第二個氣球，
 
