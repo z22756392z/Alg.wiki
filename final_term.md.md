@@ -1,6 +1,6 @@
 ## 題目
 
-出處: [[[Minimum Time to Make Rope Colorful - LeetCode](https://leetcode.com/problems/minimum-time-to-make-rope-colorful/description/)](https://leetcode.com/problems/trapping-rain-water/)](https://leetcode.com/problems/trapping-rain-water/)
+出處: [Minimum Time to Make Rope Colorful - LeetCode](https://leetcode.com/problems/minimum-time-to-make-rope-colorful/description/)
 
 Alice has `n` balloons arranged on a rope. You are given a **0-indexed** string `colors` where `colors[i]` is the color of the `ith` balloon.
 
@@ -90,7 +90,7 @@ int minCost(string colors, vector<int>& neededTime) {
     }
 ```
 
-出處:[[Java/C++/Python\] Straight Forward - Minimum Time to Make Rope Colorful - LeetCode](https://leetcode.com/problems/minimum-time-to-make-rope-colorful/solutions/831588/java-c-python-straight-forward/?orderBy=most_votes)
+出處:[Java/C++/Python\] Straight Forward - Minimum Time to Make Rope Colorful - LeetCode](https://leetcode.com/problems/minimum-time-to-make-rope-colorful/solutions/831588/java-c-python-straight-forward/?orderBy=most_votes)
 
 他一次把重複顏色的氣球當作一組組的看待，再把每組成本最貴的氣球挑出來，就是最後的氣球組合
 
