@@ -55,8 +55,9 @@ There are no longer two consecutive balloons of the same color. Total time = 1 +
 ## 解題
 
 #### Two pointer:
-完全是原創，沒有問 AI 也沒有剪貼自網路。
-​	首先有兩個指標方分別指向第一個氣球位置和第二個氣球，
+> 完全是原創，沒有問 AI 也沒有剪貼自網路。
+​	
+首先有兩個指標方分別指向第一個氣球位置和第二個氣球，
 
 ​	如果指標指向的兩個氣球顏色不一樣，就代表他們合格，同時把他們向前位移一格，
 
